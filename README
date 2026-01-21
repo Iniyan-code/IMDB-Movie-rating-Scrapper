@@ -26,7 +26,7 @@ This tool automates browser actions to handle dynamic content loading and export
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/imdb-movie-scraper.git](https://github.com/YOUR_USERNAME/imdb-movie-scraper.git)
+    git clone [https://github.com/Iniyan-code/IMDB-Movie-rating-Scrapper/tree/main)
     cd imdb-movie-scraper
     ```
 
@@ -58,4 +58,5 @@ The output CSV contains the following columns:
 * Implement a scheduler to run the script daily for tracking rating trends.
 
 ---
+
 *Disclaimer: This tool is for educational purposes only. Please respect IMDb's terms of service and `robots.txt` policy.*
