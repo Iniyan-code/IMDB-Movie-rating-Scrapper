@@ -1,0 +1,61 @@
+# IMDb Top 250 Movie Scraper
+
+## 📄 Project Description
+The IMDb Movie Rating Scraper is a Python-based automation tool designed to dynamically scrape movie data from IMDb using Selenium and Chrome WebDriver. It retrieves essential details like movie title, release year, IMDb rating, and ranking from the Top 250 Movies list.
+
+This tool automates browser actions to handle dynamic content loading and exports the data into a structured CSV format for analysis.
+
+## 🚀 Features
+* **Dynamic Movie Scraping:** Uses Selenium to handle JavaScript-rendered content and extract full details from the IMDb Top 250 page.
+* **Top Movie Rankings:** Extracts specific data points including:
+    * Movie Rank
+    * Movie Title
+    * Release Year
+    * IMDb Rating
+* **Structured Output:** Automatically saves all extracted data to a `csv` file for easy access and integration with data science tools.
+* **Headless Mode:** Configured to run silently in the background without opening a visible browser window (optional toggle available).
+* **Robust Error Handling:** Includes anti-detection measures and connection stability settings to prevent browser crashes.
+
+## 🛠️ Technologies Used
+* **Python:** Core scripting language.
+* **Selenium:** For automating browser interaction and handling dynamic page content.
+* **Pandas:** For organizing data and exporting it to CSV.
+* **WebDriver Manager:** For automatically managing and downloading the correct Chrome WebDriver.
+
+## 📦 Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/YOUR_USERNAME/imdb-movie-scraper.git](https://github.com/YOUR_USERNAME/imdb-movie-scraper.git)
+    cd imdb-movie-scraper
+    ```
+
+2.  **Install required dependencies:**
+    ```bash
+    pip install selenium pandas webdriver-manager
+    ```
+
+## ⚙️ Usage
+
+1.  **Run the scraper:**
+    ```bash
+    python imdb_scraper.py
+    ```
+
+2.  **Check the output:**
+    Once the script finishes, a file named `imdb_top_250.csv` will be generated in the project folder.
+
+## 📊 Output Format
+The output CSV contains the following columns:
+| Rank | Title | Year | IMDb Rating |
+|------|-------|------|-------------|
+| 1    | The Shawshank Redemption | 1994 | 9.3 |
+| 2    | The Godfather | 1972 | 9.2 |
+| ...  | ... | ...  | ... |
+
+## 🔮 Future Improvements
+* Expand functionality to scrape individual movie pages for cast, genre, and director details.
+* Implement a scheduler to run the script daily for tracking rating trends.
+
+---
+*Disclaimer: This tool is for educational purposes only. Please respect IMDb's terms of service and `robots.txt` policy.*
